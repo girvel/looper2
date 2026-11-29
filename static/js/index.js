@@ -591,7 +591,7 @@ const App = {
 
     const taskElement = this.constructTask(task);
     const scrollIsAtBottom = (
-      elements.tasks.clientHeight + elements.tasks.scrollTop == elements.tasks.scrollHeight
+      elements.tasks.clientHeight + elements.tasks.scrollTop >= elements.tasks.scrollHeight
     );
     elements.tasks.appendChild(taskElement);
     if (scrollIsAtBottom) {

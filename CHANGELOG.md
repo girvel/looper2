@@ -4,7 +4,7 @@
 
 - [ ] Multiline triple dot should be brighter and with space before it
 - [ ] Clicking outside should not minimize multiline tasks; minimize only on load & manually
-- [ ] Adding a task does not update scroll
+- [x] Adding a task does not update scroll
 - [ ] Up/down arrows & multiline tasks
 - [ ] On iPhone gap between tags and remainder is too large, tags div is only ~50% of the screen height
 - [ ] Set up backups
@@ -13,6 +13,7 @@
 - [ ] Switching to another tag and back resets scroll, it should not
 - [x] Shift+Enter in input field
 - [ ] Scheduled tasks shown above the recent ones, instead they should be sorted by their reappearance time
+- [ ] Reset error (like "Task already exists" on tasks submit)
 
 ## Queue
 
