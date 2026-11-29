@@ -37,6 +37,8 @@
 - [ ] Cron is slow and not vendored
 - [ ] setTimeout for scroll & such introduces 1-frame lag
 - [ ] Experiment with notifications
+- [ ] light mode
+  - [ ] autodetection?
 
 ## v0.5 Shared tasks
 
