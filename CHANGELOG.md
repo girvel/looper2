@@ -11,7 +11,7 @@
 - [ ] Writing in multiline tasks messes with the scroll
 - [ ] Clicking on a multiline task should scroll so you can see its extended contents
 - [ ] Switching to another tag and back resets scroll, it should not
-- [ ] Shift+Enter in input field
+- [x] Shift+Enter in input field
 - [ ] Scheduled tasks shown above the recent ones, instead they should be sorted by their reappearance time
 
 ## Queue

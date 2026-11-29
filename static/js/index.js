@@ -798,11 +798,11 @@ const App = {
       next.setSelectionRange(start, end);
     });
 
-    elements.input.addEventListener("keydown", (e) => {
-      if (e.key === "Enter") {
-        e.preventDefault();
-        this.submitInput();
-      }
+    elements.input.addEventListener("keydown", (ev) => {
+      const isMobile = window.matchMedia("(pointer: coarse)").matches;
+      if (ev.key !== "Enter" || ev.shiftKey || isMobile) return;
+      ev.preventDefault();
+      this.submitInput();
     });
 
     elements.input.addEventListener("input", _ => resizeTextarea(elements.input));
