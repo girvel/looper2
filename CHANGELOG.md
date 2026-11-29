@@ -1,7 +1,29 @@
-# Project Roadmap / Changlog
+# Project Roadmap / Changelog
+
+## TODO NOW
+
+- [ ] Multiline triple dot should be brighter and with space before it
+- [ ] Clicking outside should not minimize multiline tasks; minimize only on load & manually
+- [ ] Adding a task does not update scroll
+- [ ] Up/down arrows & multiline tasks
+- [ ] On iPhone gap between tags and remainder is too large, tags div is only ~50% of the screen height
+- [ ] Set up backups
+- [ ] Writing in multiline tasks messes with the scroll
+- [ ] Clicking on a multiline task should scroll so you can see its extended contents
+- [ ] Switching to another tag and back resets scroll, it should not
+- [ ] Shift+Enter in input field
+- [ ] Scheduled tasks shown above the recent ones, instead they should be sorted by their reappearance time
 
 ## Queue
 
+- [ ] When creating a tag (and maybe editing it), the next field maybe should start to include its first subtag
+- [ ] @mon + @tue in one task
+- [ ] Newbie-friendly alternatives for @cron
+- [ ] RU alternatives for @ expressions
+- [ ] Registering!!
+- [ ] Ability to hide tags
+- [ ] Ability to quickly insert current date/time
+- [ ] Front/Back limitation: '#' character in tag name required
 - [ ] Bug: on resize (for some reason only after refresh), textareas have a wrong height
 - [ ] On wide screens, display tags in a column to the left
 - [ ] Animate pressing on the header (for iphone webapp)
@@ -11,11 +33,10 @@
 - [ ] Buffer unsent tasks in a cookie?
 - [ ] Drag and drop tasks
 - [ ] Search tasks
-- [ ] -- all done -- + schedule
+- [ ] -- all done -- + seeing schedule
 - [ ] Cron is slow and not vendored
 - [ ] setTimeout for scroll & such introduces 1-frame lag
 - [ ] Experiment with notifications
-- [ ] on iPhone gap between tags and remainder is too large, tags div is only ~50% of the screen height
 
 ## v0.5 Shared tasks
 
