@@ -293,8 +293,8 @@ type authPair struct {
 	Password string `json:"password" binding:"notblank"`
 }
 
-const authLifetime int = 3600 * 24 * 30
-const iphoneAuthLifetime int = 3600 * 24 * 365
+const authLifetime int = 3600 * 24 * 365
+const iphoneAuthLifetime int = 3600 * 24 * 365 * 100
 
 func (d Deps) auth(c *gin.Context) error {
 	var pair authPair

@@ -2,6 +2,8 @@
 
 ## TODO NOW
 
+- [x] Login resets too frequently
+- [ ] Just random scrolling when clicking on #yt tasks
 - [ ] Multiline triple dot should be brighter and with space before it
 - [ ] Clicking outside should not minimize multiline tasks; minimize only on load & manually
 - [x] Adding a task does not update scroll
