@@ -5,7 +5,6 @@
 - [ ] Add manifest.json for Android PWA
 - [ ] On iphone, tasks div has horizontal scroll
 - [ ] Just random scrolling when clicking on #yt tasks
-- [ ] Multiline triple dot should be brighter and with space before it
 - [ ] Clicking outside should not minimize multiline tasks; minimize only on load & manually
 - [ ] Up/down arrows & multiline tasks
 - [ ] On iPhone gap between tags and remainder is too large, tags div is only ~50% of the screen height
@@ -15,6 +14,7 @@
 - [ ] Switching to another tag and back resets scroll, it should not
 - [ ] Scheduled tasks shown above the recent ones, instead they should be sorted by their reappearance time
 - [ ] Reset error (like "Task already exists" on tasks submit)
+- [x] Multiline triple dot should be brighter
 - [x] Can not add tasks in mobile looper
 - [x] Login resets too frequently
 - [x] Adding a task does not update scroll
@@ -22,6 +22,7 @@
 
 ## Queue
 
+- [ ] Replace "clear" button with "submit" on mobile, return multiline tasks
 - [ ] When creating a tag (and maybe editing it), the next field maybe should start to include its first subtag
 - [ ] @mon + @tue in one task
 - [ ] Newbie-friendly alternatives for @cron
