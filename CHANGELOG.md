@@ -2,20 +2,23 @@
 
 ## TODO NOW
 
-- [x] Login resets too frequently
+- [ ] Add manifest.json for Android PWA
+- [ ] On iphone, tasks div has horizontal scroll
 - [ ] Just random scrolling when clicking on #yt tasks
 - [ ] Multiline triple dot should be brighter and with space before it
 - [ ] Clicking outside should not minimize multiline tasks; minimize only on load & manually
-- [x] Adding a task does not update scroll
 - [ ] Up/down arrows & multiline tasks
 - [ ] On iPhone gap between tags and remainder is too large, tags div is only ~50% of the screen height
 - [ ] Set up backups
 - [ ] Writing in multiline tasks messes with the scroll
 - [ ] Clicking on a multiline task should scroll so you can see its extended contents
 - [ ] Switching to another tag and back resets scroll, it should not
-- [x] Shift+Enter in input field
 - [ ] Scheduled tasks shown above the recent ones, instead they should be sorted by their reappearance time
 - [ ] Reset error (like "Task already exists" on tasks submit)
+- [x] Can not add tasks in mobile looper
+- [x] Login resets too frequently
+- [x] Adding a task does not update scroll
+- [x] Shift+Enter in input field
 
 ## Queue
 

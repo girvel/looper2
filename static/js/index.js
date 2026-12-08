@@ -799,8 +799,7 @@ const App = {
     });
 
     elements.input.addEventListener("keydown", (ev) => {
-      const isMobile = window.matchMedia("(pointer: coarse)").matches;
-      if (ev.key !== "Enter" || ev.shiftKey || isMobile) return;
+      if (ev.key !== "Enter" || ev.shiftKey) return;
       ev.preventDefault();
       this.submitInput();
     });
