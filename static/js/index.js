@@ -802,6 +802,7 @@ const App = {
       if (ev.key !== "Enter" || ev.shiftKey) return;
       ev.preventDefault();
       this.submitInput();
+      elements.status.innerText = "";
     });
 
     elements.input.addEventListener("input", _ => resizeTextarea(elements.input));

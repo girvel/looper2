@@ -13,7 +13,7 @@
 - [ ] Clicking on a multiline task should scroll so you can see its extended contents
 - [ ] Switching to another tag and back resets scroll, it should not
 - [ ] Scheduled tasks shown above the recent ones, instead they should be sorted by their reappearance time
-- [ ] Reset error (like "Task already exists" on tasks submit)
+- [x] Reset error (like "Task already exists" on tasks submit)
 - [x] Multiline triple dot should be brighter
 - [x] Can not add tasks in mobile looper
 - [x] Login resets too frequently
