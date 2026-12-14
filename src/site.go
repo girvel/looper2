@@ -56,6 +56,12 @@ func (d Deps) authPage(c *gin.Context) {
 		c.Header("Cache-Control", "no-store")
 	}
 
+	_, err := c.Cookie("access_token")
+	if err == nil {
+		c.Redirect(http.StatusFound, "/")
+		return
+	}
+
 	c.HTML(http.StatusOK, "auth.tmpl", gin.H{
 		"ReleaseMode": d.Config.ReleaseMode,
 		"StaticRoot": d.Config.StaticPrefix,
