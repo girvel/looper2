@@ -2,8 +2,8 @@
 
 ## TODO NOW
 
+- [ ] Redirect /auth -> / when authorized
 - [ ] Add manifest.json for Android PWA
-- [ ] On iphone, tasks div has horizontal scroll
 - [ ] Just random scrolling when clicking on #yt tasks
 - [ ] Clicking outside should not minimize multiline tasks; minimize only on load & manually
 - [ ] Up/down arrows & multiline tasks
@@ -13,6 +13,7 @@
 - [ ] Clicking on a multiline task should scroll so you can see its extended contents
 - [ ] Switching to another tag and back resets scroll, it should not
 - [ ] Scheduled tasks shown above the recent ones, instead they should be sorted by their reappearance time
+- [x] On iphone, tasks div has horizontal scroll
 - [x] Reset error (like "Task already exists" on tasks submit)
 - [x] Multiline triple dot should be brighter
 - [x] Can not add tasks in mobile looper
@@ -22,6 +23,7 @@
 
 ## Queue
 
+- [ ] App description in /auth
 - [ ] Replace "clear" button with "submit" on mobile, return multiline tasks
 - [ ] When creating a tag (and maybe editing it), the next field maybe should start to include its first subtag
 - [ ] @mon + @tue in one task

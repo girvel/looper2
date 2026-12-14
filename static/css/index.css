@@ -47,6 +47,7 @@ body {
   margin-bottom: var(--line-height-unit);
   flex-grow: 1;
   width: 100%;
+  overflow-x: hidden;
   overflow-y: auto;
   min-height: calc(var(--line-height-unit) * 12);
 }
